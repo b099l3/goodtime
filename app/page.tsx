@@ -40,6 +40,7 @@ export default async function Home() {
                   src="/GTRC_fg_min.png"
                   alt="Good Time Running Club"
                   fill
+                  sizes="(max-width: 672px) 100vw, 672px"
                   className="object-contain"
                   priority
                 />
@@ -148,7 +149,6 @@ export default async function Home() {
               alt="Runners in action"
               fill
               className="object-cover brightness-80"
-              priority
             />
             <div className="absolute inset-0 bg-primary/80" />
             <div className="container mx-auto absolute inset-0 flex flex-col items-center justify-center text-center">
