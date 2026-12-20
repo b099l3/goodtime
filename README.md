@@ -20,6 +20,18 @@ You can start editing the page by modifying `app/page.tsx`. The page auto-update
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
+## Homepage images
+
+Keep the original stills in `public/`. `npm run dev` and `npm run build` generate
+responsive WebPs in `public/generated-images/` and a manifest for `HomeImage`.
+Run `npm run images` after changing an original during development or before
+running TypeScript on a fresh checkout. Both outputs are ignored by Git.
+
+To add a homepage image, list its filename and candidate widths in
+`scripts/generate-images.mjs`. Use `HomeImage` inside a positioned container
+with a defined size. Pass `sizes` for images narrower than the viewport.
+Keep Contentful photos on their existing CDN loader.
+
 ## Learn More
 
 To learn more about Next.js, take a look at the following resources:
