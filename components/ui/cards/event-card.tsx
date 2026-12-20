@@ -2,7 +2,7 @@
 import { EventEntry } from '@/lib/contentful';
 import { formatDate } from '@/lib/utils';
 import { Calendar, MapPin } from 'lucide-react';
-import Image from 'next/image';
+import CardImage from './card-image';
 import Link from 'next/link';
 
 interface EventCardProps {
@@ -45,9 +45,10 @@ export default function EventCard({ event }: EventCardProps) {
         <div className="p-4 pt-0">
           {imageUrl && (
             <div className="relative h-48 mb-4 py-4 rounded-md overflow-hidden">
-              <Image
+              <CardImage
                 src={imageUrl}
                 fill
+                sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
                 alt={title || 'Event Image'}
                 className="object-cover h-48 w-auto"
               />

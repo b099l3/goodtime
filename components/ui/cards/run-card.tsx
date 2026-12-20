@@ -1,5 +1,5 @@
 import { Clock, MapPin } from 'lucide-react';
-import Image from 'next/image';
+import CardImage from './card-image';
 import Link from 'next/link';
 
 interface RunCardProps {
@@ -24,11 +24,11 @@ export default function RunCard({
   return (
     <Link href={`/events/${slug}`} className="h-full">
     <div className="relative overflow-hidden rounded-xl bg-card text-card-foreground shadow h-[70vh]">
-      <Image
+      <CardImage
         src={image}
         alt='Running Photo'
         fill
-        sizes="h-[70vh]"
+        sizes="(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw"
         className="object-cover w-full h-full z-0"
       />
 
