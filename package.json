@@ -3,7 +3,10 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
+    "images": "node scripts/generate-images.mjs",
+    "predev": "npm run images",
     "dev": "next dev --turbopack",
+    "prebuild": "npm run images",
     "build": "next build",
     "start": "next start",
     "lint": "next lint"
@@ -20,6 +23,7 @@
     "react-dom": "^19.0.9",
     "react-icons": "^5.5.0",
     "react-leaflet": "^5.0.0",
+    "sharp": "^0.34.3",
     "tailwind-merge": "^3.0.2",
     "tailwindcss-animate": "^1.0.7"
   },

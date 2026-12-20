@@ -6,7 +6,7 @@ import Footer from "@/components/ui/footer"
 import FAQ from "@/components/ui/faq"
 import Header from "@/components/ui/header"
 import { getRegularRuns, getUpcomingEvents } from "@/lib/contentful"
-import Image from "next/image"
+import HomeImage from "@/components/ui/home-image"
 import Link from "next/link"
 
 export const revalidate = 3600 // Revalidate every hour
@@ -25,10 +25,9 @@ export default async function Home() {
         <section className="relative">
         <div className="h-[60vh] w-full relative overflow-hidden">
             {/* Background Image */}
-            <Image
-              src="/GTRC_min.jpg"
+            <HomeImage
+              src="GTRC_min.jpg"
               alt="Blue gradient background"
-              fill
               className="object-cover"
               priority
             />
@@ -36,10 +35,9 @@ export default async function Home() {
             {/* Foreground Image (Logo) */}
             <div className="absolute inset-0 flex items-center justify-center">
               <div className="relative w-full max-w-2xl h-[70vh]">
-                <Image
-                  src="/GTRC_fg_min.png"
+                <HomeImage
+                  src="GTRC_fg_min.png"
                   alt="Good Time Running Club"
-                  fill
                   sizes="(max-width: 672px) 100vw, 672px"
                   className="object-contain"
                   priority
@@ -54,11 +52,10 @@ export default async function Home() {
           <div className="container mx-auto">
             <div className="grid gap-6 md:grid-cols-2 items-center">
               <div className="relative aspect-[4/5] rounded-lg overflow-hidden">
-                <Image
-                  src="/HowItStarted.jpeg?height=1643&width=1088"
+                <HomeImage
+                  src="HowItStarted.jpeg"
                   alt="Group of runners"
-                  sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-                  fill
+                  sizes="(min-width: 1400px) 680px, (min-width: 768px) 50vw, 100vw"
                   className="object-cover"
                 />
               </div>
@@ -144,10 +141,9 @@ export default async function Home() {
         {/* Call to Action */}
         <section className="relative">
           <div className="h-[70vh] w-full relative">
-            <Image
-              src="/newsletter.jpeg?height=800&width=1600"
+            <HomeImage
+              src="newsletter.jpeg"
               alt="Runners in action"
-              fill
               className="object-cover brightness-80"
             />
             <div className="absolute inset-0 bg-primary/80" />

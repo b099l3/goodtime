@@ -19,6 +19,8 @@
 
 # production
 /build
+/public/generated-images/
+/lib/home-images.generated.json
 
 # misc
 .DS_Store
